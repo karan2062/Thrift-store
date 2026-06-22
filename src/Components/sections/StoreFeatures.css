@@ -1,0 +1,126 @@
+.store-features {
+  width: 100%;
+  padding: 4rem 2rem;
+  background: #fff;
+}
+
+.store-features-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.store-features-header {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 2.5rem;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #d9534f;
+  margin-bottom: 0.5rem;
+}
+
+.store-features-header h2 {
+  font-size: 2rem;
+  color: #2f4f4f;
+  margin-bottom: 0.75rem;
+}
+
+.store-features-header p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.store-features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(47, 79, 79, 0.08);
+  border-color: #d9534f;
+}
+
+.feature-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.feature-card h3 {
+  font-size: 1.05rem;
+  color: #2f4f4f;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  font-size: 0.875rem;
+  color: #777;
+  line-height: 1.55;
+}
+
+@media (max-width: 1024px) {
+  .store-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .store-features {
+    padding: 3rem 1rem;
+  }
+
+  .store-features-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .store-features-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .feature-card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    gap: 0.25rem 1rem;
+    text-align: left;
+    padding: 1.25rem;
+  }
+
+  .feature-icon {
+    grid-row: 1 / 3;
+    margin: 0;
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+  }
+
+  .feature-card h3 {
+    align-self: end;
+    margin-bottom: 0;
+  }
+}

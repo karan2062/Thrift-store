@@ -1,0 +1,139 @@
+.auth-section {
+  min-height: calc(100vh - 160px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  padding: 2.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h1 {
+  font-size: 1.75rem;
+  color: #2f4f4f;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.auth-card h1 span {
+  color: #d9534f;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 1.75rem;
+}
+
+.auth-form .form-group {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.auth-form input {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.auth-form input:focus {
+  border-color: #168585;
+  outline: none;
+}
+
+.auth-form .error {
+  color: #d9534f;
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+.auth-submit-btn {
+  width: 100%;
+  background: #2f4f4f;
+  color: #fff;
+  border: none;
+  padding: 0.85rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.auth-submit-btn:hover {
+  background: #1e3d3d;
+}
+
+.auth-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.auth-link-btn {
+  display: inline-block;
+  margin-top: 0.75rem;
+  background: transparent;
+  color: #168585;
+  border: 2px solid #168585;
+  padding: 0.65rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.auth-link-btn:hover {
+  background: #168585;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .auth-section {
+    min-height: calc(100vh - 120px);
+    padding: 1.5rem 1rem;
+  }
+
+  .auth-card {
+    padding: 2rem 1.25rem;
+  }
+
+  .auth-card h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 1.5rem 1rem;
+    box-shadow: none;
+    border: 1px solid #eee;
+  }
+
+  .auth-form input {
+    font-size: 16px;
+  }
+}

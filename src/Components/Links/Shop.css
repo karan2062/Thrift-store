@@ -1,0 +1,181 @@
+.shop-page {
+  padding: 2rem;
+  font-family: "Poppins", sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.shop-header {
+  margin-bottom: 2.5rem;
+}
+
+.shop-page h1 {
+  font-size: 2rem;
+  color: #2f4f4f;
+  margin: 0 0 0.5rem;
+}
+
+.shop-header p {
+  color: #666;
+  margin: 0;
+}
+
+.shop-category {
+  margin-bottom: 3rem;
+}
+
+.shop-category-title {
+  font-size: 1.5rem;
+  color: #2f4f4f;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #d9534f;
+  display: inline-block;
+}
+
+.shop-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.shop-product-card {
+  position: relative;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.shop-product-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.shop-product-card.shop-product-highlight {
+  border-color: #168585;
+  box-shadow: 0 0 0 3px rgba(22, 133, 133, 0.25);
+}
+
+.shop-product-card .discount-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1;
+  background: #d9534f;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.shop-card-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #f8f8f8;
+}
+
+.shop-product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.shop-product-card h4 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.shop-product-desc {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #777;
+  flex: 1;
+}
+
+.shop-product-card .price {
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.shop-product-card .old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-left: 0.5rem;
+  font-weight: normal;
+}
+
+.shop-product-card .rating {
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.shop-product-card .add-btn {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+.shop-product-card .add-btn:hover {
+  background: #d9534f;
+}
+
+@media (max-width: 900px) {
+  .shop-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .shop-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .shop-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .shop-category-title {
+    font-size: 1.25rem;
+  }
+
+  .shop-product-grid {
+    gap: 1rem;
+  }
+
+  .shop-product-card {
+    padding: 0.85rem;
+  }
+
+  .shop-product-card h4 {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-page {
+    padding: 1.25rem 0.75rem;
+  }
+
+  .shop-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-category {
+    margin-bottom: 2rem;
+  }
+}
